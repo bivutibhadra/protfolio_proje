@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+            <li><a href="#hero-section" class="active">Hero Section</a></li>
+            <li><a href="#about-section">About Section</a></li>
+            <li><a href="#projects-section">Projects Section</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <header>
+            <h1>Content Management</h1>
+        </header>
+
+        <main>
+            <section id="hero-section">
+                <h2>Hero Section</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="hero-title">Title</label>
+                        <input type="text" id="hero-title" name="hero-title" value="Hi, I'm John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="hero-subtitle">Sub-title</label>
+                        <input type="text" id="hero-subtitle" name="hero-subtitle" value="A Creative Developer">
+                    </div>
+                    <div class="form-group">
+                        <label for="hero-button">Button Value</label>
+                        <input type="text" id="hero-button" name="hero-button" value="View My Work">
+                    </div>
+                    <button type="submit" class="btn">Save Hero Section</button>
+                </form>
+            </section>
+
+            <section id="about-section" class="hidden">
+                <h2>About Section</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="about-image">Image</label>
+                        <input type="file" id="about-image" name="about-image">
+                    </div>
+                    <div class="form-group">
+                        <label for="about-text">Description</label>
+                        <textarea id="about-text" name="about-text" rows="5">I am a passionate and creative developer with a love for building beautiful and functional websites. I have experience in a variety of technologies including HTML, CSS, JavaScript, and React. I am always eager to learn new things and take on new challenges.</textarea>
+                    </div>
+                    <button type="submit" class="btn">Save About Section</button>
+                </form>
+            </section>
+
+            <section id="projects-section" class="hidden">
+                <h2>Projects Section</h2>
+                <div class="project-entry">
+                    <h3>Project 1</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="project1-image">Image</label>
+                            <input type="file" id="project1-image" name="project1-image">
+                        </div>
+                        <div class="form-group">
+                            <label for="project1-title">Title</label>
+                            <input type="text" id="project1-title" name="project1-title" value="Project One">
+                        </div>
+                        <div class="form-group">
+                            <label for="project1-description">Description</label>
+                            <textarea id="project1-description" name="project1-description" rows="3">A brief description of the project.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="project1-button">Button Value</label>
+                            <input type="text" id="project1-button" name="project1-button" value="View Project">
+                        </div>
+                        <button type="submit" class="btn">Save Project 1</button>
+                    </form>
+                </div>
+                 <div class="project-entry">
+                    <h3>Project 2</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="project2-image">Image</label>
+                            <input type="file" id="project2-image" name="project2-image">
+                        </div>
+                        <div class="form-group">
+                            <label for="project2-title">Title</label>
+                            <input type="text" id="project2-title" name="project2-title" value="Project Two">
+                        </div>
+                        <div class="form-group">
+                            <label for="project2-description">Description</label>
+                            <textarea id="project2-description" name="project2-description" rows="3">A brief description of the project.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="project2-button">Button Value</label>
+                            <input type="text" id="project2-button" name="project2-button" value="View Project">
+                        </div>
+                        <button type="submit" class="btn">Save Project 2</button>
+                    </form>
+                </div>
+                 <div class="project-entry">
+                    <h3>Project 3</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="project3-image">Image</label>
+                            <input type="file" id="project3-image" name="project3-image">
+                        </div>
+                        <div class="form-group">
+                            <label for="project3-title">Title</label>
+                            <input type="text" id="project3-title" name="project3-title" value="Project Three">
+                        </div>
+                        <div class="form-group">
+                            <label for="project3-description">Description</label>
+                            <textarea id="project3-description" name="project3-description" rows="3">A brief description of the project.</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="project3-button">Button Value</label>
+                            <input type="text" id="project3-button" name="project3-button" value="View Project">
+                        </div>
+                        <button type="submit" class="btn">Save Project 3</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
